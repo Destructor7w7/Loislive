@@ -1,0 +1,219 @@
+.about-us-page {
+    background-color: #ffffff;
+    min-height: 100vh;
+}
+
+.about-us-intro {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.about-us-intro p {
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.2rem;
+    color: #333;
+}
+
+/* Section Titles */
+.section-title {
+    font-family: 'Pixelify Sans', Impact, sans-serif;
+    font-size: 3rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 20px;
+}
+
+.section-description,
+.section-subtitle {
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.1rem;
+    color: #333;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+/* Who We Are Section */
+.who-we-are-section {
+    padding: 60px 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.who-we-are-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.who-we-are-content {
+    flex: 1;
+    max-width: 500px;
+}
+
+.who-we-are-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.who-we-are-image img {
+    max-width: 300px;
+    height: auto;
+}
+
+.about-cta-btn {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: transparent;
+    color: #1a1a1a;
+    font-family: 'Outfit', sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    border: 2px solid #1a1a1a;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+}
+
+.about-cta-btn:hover {
+    background-color: #1a1a1a;
+    color: #ffffff;
+}
+
+/* Mission and Vision Section */
+.mission-vision-section {
+    padding: 80px 40px;
+    background-color: #f9f9f9;
+}
+
+.mission-vision-container {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    max-width: 1200px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+
+.mv-card {
+    flex: 1;
+    min-width: 300px;
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.mv-card:hover {
+    transform: translateY(-10px);
+}
+
+.mv-icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.mv-card h3 {
+    font-family: 'Pixelify Sans', Impact, sans-serif;
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #1a1a1a;
+}
+
+.mv-card p {
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.1rem;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* Quick Contact Section */
+.quick-contact-section {
+    background-color: #ffffff;
+}
+
+/* Location Section */
+.location-section {
+    padding: 80px 40px;
+    background-color: #ffffff;
+}
+
+.location-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.location-info {
+    flex: 1;
+    max-width: 400px;
+}
+
+.location-details {
+    margin-top: 40px;
+}
+
+.detail-item {
+    margin-bottom: 20px;
+}
+
+.detail-item h4 {
+    font-family: 'Pixelify Sans', Impact, sans-serif;
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+    color: #1a1a1a;
+}
+
+.detail-item p {
+    font-family: 'Outfit', sans-serif;
+    font-size: 1rem;
+    color: #555;
+}
+
+.location-map {
+    flex: 1;
+    height: 400px;
+    background-color: #e0e0e0;
+    border-radius: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.map-placeholder {
+    font-size: 3rem;
+    color: #999;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .mission-vision-container {
+        flex-direction: column;
+        gap: 40px;
+    }
+}
+
+@media (max-width: 768px) {
+    .section-title {
+        font-size: 2.5rem;
+    }
+
+    .who-we-are-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .location-container {
+        flex-direction: column;
+    }
+
+    .location-map {
+        height: 300px;
+    }
+}

@@ -1,0 +1,118 @@
+.content-marketing-section {
+    position: relative;
+    width: 100%;
+    min-height: 500px;
+    background-color: #1a1a1a;
+    background-image: url('/content-marketing-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 100px 60px;
+    overflow: hidden;
+}
+
+/* Dark overlay */
+.content-marketing-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(26, 26, 26, 0.7);
+    z-index: 1;
+}
+
+.content-marketing-content {
+    position: relative;
+    z-index: 2;
+    max-width: 600px;
+    color: #ffffff;
+    padding: 0 20px;
+}
+
+.content-marketing-title {
+    font-family: 'Pixelify Sans', Impact, sans-serif;
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 30px;
+    line-height: 1.2;
+    letter-spacing: 1px;
+    color: #ffffff;
+}
+
+.content-marketing-highlight {
+    color: #4a90e2;
+}
+
+.content-marketing-description {
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.2rem;
+    line-height: 1.8;
+    margin-bottom: 40px;
+    color: rgba(255, 255, 255, 0.95);
+    max-width: 550px;
+}
+
+.content-marketing-cta {
+    display: inline-block;
+    padding: 18px 50px;
+    background-color: #4a90e2;
+    color: #ffffff;
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 20px rgba(74, 144, 226, 0.3);
+    border: none;
+}
+
+.content-marketing-cta:hover {
+    background-color: #ffffff;
+    color: #4a90e2;
+    border: 2px solid #4a90e2;
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(74, 144, 226, 0.4);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .content-marketing-section {
+        min-height: 400px;
+        padding: 80px 30px;
+        justify-content: center;
+    }
+
+    .content-marketing-content {
+        text-align: center;
+        max-width: 100%;
+    }
+
+    .content-marketing-title {
+        font-size: 2.2rem;
+    }
+
+    .content-marketing-description {
+        font-size: 1rem;
+    }
+
+    .content-marketing-cta {
+        padding: 15px 40px;
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .content-marketing-title {
+        font-size: 1.8rem;
+    }
+
+    .content-marketing-description {
+        font-size: 0.95rem;
+    }
+}

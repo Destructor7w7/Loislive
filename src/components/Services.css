@@ -1,0 +1,174 @@
+/* Services Section */
+.services-section {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1383.5 / 871;
+    background-image: url('/Loislivefondo.svg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    margin: 0;
+    overflow-x: hidden;
+    /* Prevent horizontal scroll */
+}
+
+.services-container {
+    width: 100%;
+    max-width: 1800px;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 2;
+    box-sizing: border-box;
+}
+
+.services-title {
+    font-size: 5rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    color: #ffffff;
+    margin-bottom: 60px;
+    letter-spacing: 2px;
+    font-family: Impact, 'Arial Black', sans-serif;
+    text-align: center;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 50px;
+    width: 100%;
+    justify-items: center;
+    box-sizing: border-box;
+}
+
+.service-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+    width: 100%;
+    max-width: 380px;
+}
+
+.service-item:hover {
+    transform: translateY(-10px);
+}
+
+.service-image {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 55px;
+    border: 5px solid #b3e5fc;
+    margin-bottom: 25px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    background-color: #000;
+}
+
+.service-text {
+    font-size: 1.3rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    text-align: center;
+    line-height: 1.2;
+    color: #ffffff;
+    transition: color 0.3s ease;
+    font-family: Impact, 'Arial Black', sans-serif;
+    max-width: 300px;
+}
+
+.service-item:hover .service-text {
+    color: #FFD700;
+}
+
+/* Responsive */
+@media (max-width: 1400px) {
+    .services-grid {
+        gap: 30px;
+    }
+
+    .service-item {
+        max-width: 300px;
+    }
+
+    .services-title {
+        font-size: 4rem;
+    }
+}
+
+/* Force single column stack for Tablets and Mobile (up to 1024px) */
+@media (max-width: 1024px) {
+    .services-section {
+        aspect-ratio: auto;
+        min-height: 100vh;
+        background-image: url('/Loislivefondocel.svg');
+        padding: 60px 15px;
+        /* Reduced padding for mobile */
+        overflow-x: hidden;
+    }
+
+    .services-container {
+        padding: 0 10px;
+        /* Reduced padding */
+    }
+
+    .services-title {
+        font-size: 3rem;
+        /* Reduced size */
+        margin-bottom: 40px;
+        letter-spacing: 1px;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr !important;
+        gap: 40px;
+        max-width: 100%;
+        /* Allow full width */
+        width: 100%;
+        padding: 0;
+    }
+
+    .service-item {
+        max-width: 90%;
+        /* Prevent edge-to-edge */
+    }
+
+    .service-image {
+        border-radius: 35px;
+        /* Smaller radius for mobile */
+    }
+
+    .service-text {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .services-section {
+        padding: 40px 10px;
+    }
+
+    .services-container {
+        padding: 0 5px;
+    }
+
+    .services-title {
+        font-size: 2.2rem;
+        margin-bottom: 30px;
+    }
+
+    .services-grid {
+        gap: 30px;
+    }
+
+    .service-text {
+        font-size: 1.1rem;
+    }
+}

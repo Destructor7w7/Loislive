@@ -1,0 +1,194 @@
+/* Footer Section Styles */
+.footer-section {
+    position: relative;
+    width: 100%;
+    min-height: 80vh;
+    background: linear-gradient(to bottom, #ffffff 0%, #dbeaf9 40%, #63b5f6 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 0;
+    text-align: center;
+    overflow: hidden;
+    padding-bottom: 0;
+}
+
+.footer-content {
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+    justify-content: space-between;
+    flex: 1;
+    position: relative;
+    z-index: 50;
+}
+
+.footer-title {
+    font-family: Impact, 'Arial Black', sans-serif;
+    font-weight: 900;
+    text-transform: uppercase;
+    font-size: 2.5rem;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    padding: 20px 20px 0 20px;
+}
+
+.text-dark {
+    color: #002b49;
+}
+
+.text-green {
+    color: #2e7d32;
+}
+
+.footer-image-container {
+    flex: 1;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    width: 100%;
+    margin-top: 20px;
+    position: relative;
+    z-index: 100;
+}
+
+.footer-image {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    margin-bottom: -20px;
+    position: relative;
+    z-index: 100;
+}
+
+/* Water Effect - Olas DETRÁS de isla y botones */
+.footer-water {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 200px;
+    overflow: visible;
+    z-index: 0;
+    /* LO MÁS BAJO POSIBLE */
+}
+
+.wave {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center bottom;
+    background-repeat: no-repeat;
+}
+
+/* OLA1.svg - La más al fondo */
+.wave1 {
+    background-image: url('/OLA1.svg');
+    animation: moveWaveSubtle 2.5s ease-in-out infinite alternate;
+    z-index: 1;
+    opacity: 1;
+}
+
+/* OLA2.svg - Segunda capa */
+.wave2 {
+    background-image: url('/OLA2.svg');
+    animation: moveWaveSubtle 2s ease-in-out infinite alternate-reverse;
+    z-index: 2;
+    opacity: 1;
+}
+
+/* OLA3.svg - Tercera capa */
+.wave3 {
+    background-image: url('/OLA3.svg');
+    animation: moveWaveSubtle 1.5s ease-in-out infinite alternate;
+    z-index: 3;
+    opacity: 1;
+}
+
+/* OLA4.svg - La más al frente (pero detrás de isla y botones) */
+.wave4 {
+    background-image: url('/OLA4.svg');
+    animation: moveWaveSubtle 1s ease-in-out infinite alternate-reverse;
+    z-index: 4;
+    opacity: 1;
+}
+
+/* Movimiento muy sutil - solo 10 píxeles */
+@keyframes moveWaveSubtle {
+    0% {
+        transform: translateX(-10px);
+    }
+
+    100% {
+        transform: translateX(20px);
+    }
+}
+
+.footer-socials {
+    margin-top: auto;
+    padding-bottom: 20px;
+    position: absolute;
+    bottom: 10px;
+    z-index: 200;
+    width: 100%;
+}
+
+.socials-text {
+    font-weight: 900;
+    font-size: 1rem;
+    margin-bottom: 10px;
+    color: #8B4513;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.social-icons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.social-icon {
+    text-decoration: none;
+    color: #8B4513;
+    font-weight: 900;
+    transition: transform 0.3s ease;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.social-icon svg {
+    width: 28px;
+    height: 28px;
+    fill: currentColor;
+}
+
+.social-icon:hover {
+    transform: scale(1.2);
+}
+
+.copyright {
+    font-size: 0.7rem;
+    color: #8B4513;
+    font-weight: 700;
+    opacity: 0.9;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .footer-title {
+        font-size: 1.8rem;
+    }
+
+    .footer-section {
+        min-height: 60vh;
+    }
+}

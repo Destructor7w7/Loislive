@@ -1,0 +1,121 @@
+/* Marketing Services Grid Section */
+.marketing-grid-section {
+    padding: 80px 40px;
+    /* Added horizontal padding for margins */
+    background-color: #ffffff;
+}
+
+.marketing-grid-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.marketing-grid-title {
+    font-family: Impact, 'Arial Black', sans-serif;
+    font-size: 3rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    color: #002b49;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.marketing-grid-subtitle {
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.2rem;
+    color: #666;
+    font-weight: 400;
+}
+
+.marketing-grid {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    /* 8 columns in one line for desktop */
+    gap: 20px;
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
+.marketing-item {
+    background: #ffffff;
+    border: 2px solid #e0e0e0;
+    border-radius: 15px;
+    text-align: center;
+    padding: 25px 15px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.marketing-item:hover {
+    transform: translateY(-5px);
+    border-color: #4a90e2;
+    box-shadow: 0 8px 20px rgba(74, 144, 226, 0.15);
+}
+
+.marketing-icon {
+    font-size: 2.5rem;
+    color: #999;
+    margin-bottom: 12px;
+    transition: color 0.3s ease;
+}
+
+.marketing-item:hover .marketing-icon {
+    color: #4a90e2;
+}
+
+.marketing-item h3 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #002b49;
+    line-height: 1.3;
+    margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 1400px) {
+    .marketing-grid {
+        grid-template-columns: repeat(4, 1fr);
+        /* 4 columns on smaller desktops */
+    }
+}
+
+@media (max-width: 768px) {
+    .marketing-grid-section {
+        padding: 60px 20px;
+    }
+
+    .marketing-grid-title {
+        font-size: 2.2rem;
+    }
+
+    .marketing-grid-subtitle {
+        font-size: 1rem;
+    }
+
+    .marketing-grid {
+        grid-template-columns: repeat(2, 1fr);
+        /* 2 columns on mobile */
+        gap: 15px;
+    }
+
+    .marketing-item {
+        padding: 20px 12px;
+    }
+
+    .marketing-icon {
+        font-size: 2rem;
+    }
+
+    .marketing-item h3 {
+        font-size: 0.8rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .marketing-grid {
+        grid-template-columns: repeat(2, 1fr);
+        /* Keep 2 columns even on small mobile */
+    }
+}

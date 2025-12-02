@@ -1,0 +1,71 @@
+.feature-card {
+    background: transparent;
+    padding: 40px 30px;
+    border: none;
+    transition: all 0.3s ease;
+    height: 100%;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    background: transparent;
+    box-shadow: none;
+}
+
+.feature-card-content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.feature-card-title {
+    font-family: Impact, 'Arial Black', sans-serif;
+    font-size: 2rem;
+    color: #ffffff;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.feature-card-description {
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.9);
+    line-height: 1.6;
+    margin: 0;
+}
+
+.feature-card-cta {
+    align-self: flex-start;
+    padding: 12px 30px;
+    background: #ffffff;
+    color: #667eea;
+    border: none;
+    border-radius: 25px;
+    font-family: 'Outfit', sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.feature-card-cta:hover {
+    background: #ffffff;
+    color: #667eea;
+    border: 2px solid #667eea;
+    transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .feature-card {
+        padding: 30px 20px;
+    }
+
+    .feature-card-title {
+        font-size: 1.6rem;
+    }
+
+    .feature-card-description {
+        font-size: 1rem;
+    }
+}
